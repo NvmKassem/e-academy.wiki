@@ -11,7 +11,7 @@
              Anis Brachemi - 40177727 - (anisdzdev),
              Youssef Morcos - 40124441 - (YoussefMorcos),
              Jonathan Haddad - 40111053 - (jonathan-githubofficial),
-             Ayman Mansoor
+             Ayman Mansoor - 40108719 - (AymanMansoor)
 
 
 ### Project GitHub Access
@@ -35,7 +35,7 @@
         -
     Jonathan Haddad - 40111053 - (jonathan-githubofficial)
         -
-    Ayman Mansoor
+    Ayman Mansoor - 40108719 - (AymanMansoor)
         -
 
 # Meeting Minutes
