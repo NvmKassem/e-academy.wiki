@@ -1,6 +1,5 @@
 # Documentation
 ### Cover Page
-    Website: BetterBuy
     Course: SOEN 342
     Instructor: Joumana Dargham
     Team: A
