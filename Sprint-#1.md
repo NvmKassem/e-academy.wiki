@@ -1,1 +1,54 @@
-Sprint 1
+# Documentation
+### Cover Page
+    Website: BetterBuy
+    Course: SOEN 342
+    Instructor: Joumana Dargham
+    Team: A
+    Members: Adir Ben-David 40190551 - (beezzyy), 
+             Jonathan Abitbol 40190550 - (yoniabitbol), 
+             Reuven Ostrofsky 40188881 - (reuven1203), 
+             Emilie Rosenthal-Bustamante 40134421 - (emrb9),
+             Kassem El-Zoghbi - 40174145 - (NvmKassem),
+             Anis Brachemi - 40177727 - (anisdzdev),
+             Youssef Morcos - 40124441 - (YoussefMorcos),
+             Jonathan Haddad
+             Ayman Mansoor
+
+
+### Project GitHub Access
+    To access the GitHub repository for BetterBuy, navigate to the following link -> https://github.com/NvmKassem/e-academy
+    From there, you will be able to view the source code for the project, the user stories, and the wiki pages with more information.
+    
+### Task Breakdown
+    Adir Ben-David 40190551 - (beezzyy) 
+        - 
+    Jonathan Abitbol 40190550 - (yoniabitbol)
+        -
+    Reuven Ostrofsky 40188881 - (reuven1203)
+        -
+    Emilie Rosenthal-Bustamante 40134421 - (emrb9)
+        -
+    Kassem El-Zoghbi - 40174145 - (NvmKassem)
+        -
+    Anis Brachemi - 40177727 - (anisdzdev)
+        -
+    Youssef Morcos - 40124441 - (YoussefMorcos)
+        -
+    Jonathan Haddad
+        -
+    Ayman Mansoor
+        -
+
+# Meeting Minutes
+## Meeting Minutes #1 Sept 19th, 2022 7:00 PM
+
+Waiting for all participants, and inviting everyone to the GitHub project. 
+
+Discussion of different technologies we can use for this project
+
+Discussion of Grading Rubric
+
+Discussion of Roles:
+
+
+***
