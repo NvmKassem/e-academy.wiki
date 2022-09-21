@@ -1,1 +1,0 @@
-[Sprint 1 SOEN342](https://github.com/NvmKassem/e-academy/wiki/Meeting-%231)
