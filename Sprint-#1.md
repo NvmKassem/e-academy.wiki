@@ -10,7 +10,7 @@
              Kassem El-Zoghbi - 40174145 - (NvmKassem),
              Anis Brachemi - 40177727 - (anisdzdev),
              Youssef Morcos - 40124441 - (YoussefMorcos),
-             Jonathan Haddad
+             Jonathan Haddad - 40111053 - (jonathan-githubofficial),
              Ayman Mansoor
 
 
@@ -33,7 +33,7 @@
         -
     Youssef Morcos - 40124441 - (YoussefMorcos)
         -
-    Jonathan Haddad
+    Jonathan Haddad - 40111053 - (jonathan-githubofficial)
         -
     Ayman Mansoor
         -
