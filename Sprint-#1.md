@@ -32,12 +32,13 @@
         - Add abstract to Phase I
     Kassem El-Zoghbi - 40174145 - (NvmKassem)
         - Create GitHub repository and invite members
+        - Part II: E-Academy presentation
     Anis Brachemi - 40177727 - (anisdzdev)
         - Part II: E-Academy presentation
     Youssef Morcos - 40124441 - (YoussefMorcos)
-        -
+        - Find 2 Elicitation Techniques and Write Document
     Jonathan Haddad - 40111053 - (jonathan-githubofficial)
-        -
+        - Find 2 Elicitation Techniques and Write Document
     Ayman Mansoor - 40108719 - (AymanMansoor)
         - Meeting documentation 
 
@@ -59,4 +60,16 @@
 ### 10:00 PM - 10:10 PM
 - Waiting for all participants to join, and inviting people who did not get an invite to join the GitHub project initially.
 
+- All members able to attend except for Youssef Morcos due to an emergency. 
+
 ### 10:10 PM - 10:30 PM
+- Going through the document for Phase 1 submission 
+- Majority of the tasks were assigned, however Youssef Morcos and Jonathan Haddad did not get assigned to any particular task.
+- Decided to assign "Find 2 Elicitation Techniques and Write Document" to Youssef Morcos and Jonathan Haddad.
+- Kassem El-Zoghbi joins Anis Brachemi to help out with his task "Part II: E-Academy presentation". 
+
+### 10:30 PM - 10:40 PM
+- Concluded, more review is needed before the submission of Phase I.
+- Decided to arrange another meeting since not everything was properly assigned at the initial meeting.
+
+## Meeting Minutes #3 Oct 1st, 2022 8:00 AM
