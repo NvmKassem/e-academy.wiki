@@ -44,19 +44,19 @@
 # Meeting Minutes
 ## Meeting Minutes #1 Sept 19th, 2022 7:00 PM
 ### 7:00 PM - 7:15 PM
-Waiting for all participants, and inviting everyone to the GitHub project. 
+- Waiting for all participants, and inviting everyone to the GitHub project. 
 
 ### 7:15 PM - 7:25 PM
-Discussion of different technologies we can use for this project.
-Discussion of Grading Rubric.
-Discussion of Roles and how to seperate them.
-Decided to seperate some tasks to be done individually and some within a small number of members
+- Discussion of different technologies we can use for this project.
+- Discussion of Grading Rubric.
+- Discussion of Roles and how to seperate them.
+- Decided to seperate some tasks to be done individually and some within a small number of members
 
 ### 7:25 PM - 7:30 PM
-Decided to schedule another meeting before Phase I submission. Needed to catch up with other members and their progress. Also, to review everything together before the submission. 
+- Decided to schedule another meeting before Phase I submission. Needed to catch up with other members and their progress. Also, to review everything together before the submission. 
 
 ## Meeting Minutes #2 Sept 28th, 2022 10:00 PM
 ### 10:00 PM - 10:10 PM
-Waiting for all participants to join, and inviting people who did not get an invite to join the GitHub project initially.
+- Waiting for all participants to join, and inviting people who did not get an invite to join the GitHub project initially.
 
 ### 10:10 PM - 10:30 PM
