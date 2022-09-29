@@ -15,7 +15,7 @@
 
 
 ### Project GitHub Access
-    To access the GitHub repository, navigate to the following link ->[https://github.com/NvmKassem/e-academy](https://github.com/NvmKassem/e-academy)
+    To access the GitHub repository, navigate to the following link -> https://github.com/NvmKassem/e-academy
     From there, you will be able to view the source code for the project, the user stories, and the wiki pages with more information.
     
 ### Task Breakdown
