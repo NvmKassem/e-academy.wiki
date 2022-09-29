@@ -20,16 +20,23 @@
     
 ### Task Breakdown
     Adir Ben-David 40190551 - (beezzyy) 
+        - Updated the ReadMe file
+        - Organized the Wiki section
+        - Created the issues
         - Find 3 similar systems and study their features
         - Comparative Study Report
     Jonathan Abitbol 40190550 - (yoniabitbol)
+        - Updated the ReadMe file
+        - Created the issues
         - Find 3 similar systems and study their features
         - Comparative Study Report
     Reuven Ostrofsky 40188881 - (reuven1203)
+        - Updated the ReadMe file
         - Find 3 similar systems and study their features
         - Comparative Study Report
     Emilie Rosenthal-Bustamante 40134421 - (emrb9)
         - Add abstract to Phase I
+        - Organized the Wiki section
     Kassem El-Zoghbi - 40174145 - (NvmKassem)
         - Create GitHub repository and invite members
         - Part II: E-Academy presentation
@@ -40,7 +47,8 @@
     Jonathan Haddad - 40111053 - (jonathan-githubofficial)
         - Find 2 Elicitation Techniques and Write Document
     Ayman Mansoor - 40108719 - (AymanMansoor)
-        - Meeting documentation 
+        - Meeting documentation
+        - Organized the Wiki section 
 
 # Meeting Minutes
 ## Meeting Minutes #1 Sept 19th, 2022 7:00 PM
@@ -50,8 +58,9 @@
 ### 7:15 PM - 7:25 PM
 - Discussion of different technologies we can use for this project.
 - Discussion of Grading Rubric.
-- Discussion of Roles and how to seperate them.
-- Decided to seperate some tasks to be done individually and some within a small number of members
+- Discussion of Roles and how to separate them.
+- Decided to separate some tasks to be done individually and some within a small number of members
+- Created the Google Docs and invited all the members
 
 ### 7:25 PM - 7:30 PM
 - Decided to schedule another meeting before Phase I submission. Needed to catch up with other members and their progress. Also, to review everything together before the submission. 
@@ -64,7 +73,7 @@
 
 ### 10:10 PM - 10:30 PM
 - Going through the document for Phase 1 submission 
-- Majority of the tasks were assigned, however Youssef Morcos and Jonathan Haddad did not get assigned to any particular task.
+- Majority of the tasks were assigned, however, Youssef Morcos and Jonathan Haddad did not get assigned to any particular task.
 - Decided to assign "Find 2 Elicitation Techniques and Write Document" to Youssef Morcos and Jonathan Haddad.
 - Kassem El-Zoghbi joins Anis Brachemi to help out with his task "Part II: E-Academy presentation". 
 
@@ -72,4 +81,4 @@
 - Concluded, more review is needed before the submission of Phase I.
 - Decided to arrange another meeting since not everything was properly assigned at the initial meeting.
 
-## Meeting Minutes #3 Oct 1st, 2022 8:00 AM
+## Meeting Minutes #3 Oct 1st, 2022 9:00 AM
