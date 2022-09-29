@@ -20,34 +20,38 @@
     
 ### Task Breakdown
     Adir Ben-David 40190551 - (beezzyy) 
-        - 
+        - Find 3 similar systems and study their features
+        - Comparative Study Report
     Jonathan Abitbol 40190550 - (yoniabitbol)
-        -
+        - Find 3 similar systems and study their features
+        - Comparative Study Report
     Reuven Ostrofsky 40188881 - (reuven1203)
-        -
+        - Find 3 similar systems and study their features
+        - Comparative Study Report
     Emilie Rosenthal-Bustamante 40134421 - (emrb9)
-        -
+        - Add abstract to Phase I
     Kassem El-Zoghbi - 40174145 - (NvmKassem)
-        -
+        - Create GitHub repository and invite members
     Anis Brachemi - 40177727 - (anisdzdev)
-        -
+        - Part II: E-Academy presentation
     Youssef Morcos - 40124441 - (YoussefMorcos)
         -
     Jonathan Haddad - 40111053 - (jonathan-githubofficial)
         -
     Ayman Mansoor - 40108719 - (AymanMansoor)
-        -
+        - Meeting documentation 
 
 # Meeting Minutes
 ## Meeting Minutes #1 Sept 19th, 2022 7:00 PM
 
 Waiting for all participants, and inviting everyone to the GitHub project. 
 
-Discussion of different technologies we can use for this project
+Discussion of different technologies we can use for this project.
 
-Discussion of Grading Rubric
+Discussion of Grading Rubric.
 
-Discussion of Roles:
+Discussion of Roles and how to seperate them.
 
+Decided to seperate some tasks to be done individually and some within a small number of members
 
-***
+Decided to schedule another meeting before Phase I submission. Needed to catch up with other members and their progress. Also, to review everything together before the submission. 
