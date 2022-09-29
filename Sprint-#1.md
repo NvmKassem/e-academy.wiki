@@ -55,3 +55,9 @@ Discussion of Roles and how to seperate them.
 Decided to seperate some tasks to be done individually and some within a small number of members
 
 Decided to schedule another meeting before Phase I submission. Needed to catch up with other members and their progress. Also, to review everything together before the submission. 
+
+## Meeting Minutes #2 Sept 28th, 2022 10:00 PM
+### 10:00 PM - 10:00 PM
+Waiting for all participants to join, and inviting people who did not get an invite to join the GitHub project initially.
+
+### 10:10 PM - 10:30 PM
