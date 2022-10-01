@@ -88,7 +88,7 @@
 ### 9:20 AM - 9:30 AM
 - Decide to postpone the meeting at a later time during the day because majority people we're unable to attend 
 
-##Meeting Minutes #4 Oct 1st, 2022 2:00 PM
+## Meeting Minutes #4 Oct 1st, 2022 2:00 PM
 ### 2:00 PM - 2:10 PM
 - Waiting for all members to join the call. 
 - Adir Ben-David and Emilie Rosenthal-Bustamante not able to attend the meeting.
