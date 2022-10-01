@@ -84,11 +84,15 @@
 ## Meeting Minutes #3 Oct 1st, 2022 9:00 AM
 ### 9:00 AM - 9:20 AM
 - Waiting for all members to join the call. 
-
-### 9:20 AM - 9:30 AM
-- Decide to postpone the meeting at a later time during the day because majority people we're unable to attend 
+- Decide to postpone the meeting at a later time during the day because majority people were unable to attend.
 
 ## Meeting Minutes #4 Oct 1st, 2022 2:00 PM
 ### 2:00 PM - 2:10 PM
 - Waiting for all members to join the call. 
-- Adir Ben-David and Emilie Rosenthal-Bustamante not able to attend the meeting.
+- Only Adir Ben-David, Anis Brachemi, Kassem El-Zoghbi and Ayman Mansoor able to attend the meeting.
+
+### 2:10 PM - 2:40 PM
+- Reviewing and finalising the submission document.
+- Going through the grading scheme to make sure all points are finished.
+
+
