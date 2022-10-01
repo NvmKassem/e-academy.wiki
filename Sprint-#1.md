@@ -82,3 +82,13 @@
 - Decided to arrange another meeting since not everything was properly assigned at the initial meeting.
 
 ## Meeting Minutes #3 Oct 1st, 2022 9:00 AM
+### 9:00 AM - 9:20 AM
+- Waiting for all members to join the call. 
+
+### 9:20 AM - 9:30 AM
+- Decide to postpone the meeting at a later time during the day because majority people we're unable to attend 
+
+##Meeting Minutes #4 Oct 1st, 2022 2:00 PM
+### 2:00 PM - 2:10 PM
+- Waiting for all members to join the call. 
+- Adir Ben-David and Emilie Rosenthal-Bustamante not able to attend the meeting.
