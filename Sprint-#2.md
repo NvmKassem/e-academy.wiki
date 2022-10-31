@@ -3,26 +3,27 @@
 ### 8:00 PM - 8:15 PM
 - Waiting for all participants, and inviting everyone to the GitHub project. 
 ### 8:15 PM - 9:00 PM
-- Assigned the tasks
+- Assigned the tasks to all team members 
 
- Task Breakdown
+ Task Breakdown:
 
     Adir Ben-David 40190551 - (beezzyy) 
-        - 
+        - Positioning (Problem Statement, Product Position Statement)
     Jonathan Abitbol 40190550 - (yoniabitbol)
-        - 
+        - Stakeholder Description (Stakeholder Summary, User Summary)
     Reuven Ostrofsky 40188881 - (reuven1203)
-        - 
+        - Assumption and Dependencies
     Emilie Rosenthal-Bustamante 40134421 - (emrb9)
-        - 
+        - Introduction
     Kassem El-Zoghbi - 40174145 - (NvmKassem)
-        - 
+        - Risk and Feasibility 
     Anis Brachemi - 40177727 - (anisdzdev)
         - 
     Youssef Morcos - 40124441 - (YoussefMorcos)
-        - 
+        - Stakeholder Description (User Environment,Key Stakeholder or User Needs)
     Jonathan Haddad - 40111053 - (jonathan-githubofficial)
-        - 
+        - Use Case Diagram
+        - Stakeholder Description (User Environment,Key Stakeholder or User Needs)
     Ayman Mansoor - 40108719 - (AymanMansoor)
+        - Product overview (Product Perspective)
         - Meeting documentation
-        - 
