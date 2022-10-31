@@ -9,12 +9,14 @@
 
     Adir Ben-David 40190551 - (beezzyy) 
         - Positioning (Problem Statement, Product Position Statement)
+        - Generated the Final Document
     Jonathan Abitbol 40190550 - (yoniabitbol)
         - Stakeholder Description (Stakeholder Summary, User Summary)
     Reuven Ostrofsky 40188881 - (reuven1203)
         - Assumption and Dependencies
     Emilie Rosenthal-Bustamante 40134421 - (emrb9)
         - Introduction
+        - Created tasks for Sprint 2
     Kassem El-Zoghbi - 40174145 - (NvmKassem)
         - Risk and Feasibility 
     Anis Brachemi - 40177727 - (anisdzdev)
