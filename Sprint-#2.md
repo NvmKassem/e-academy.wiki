@@ -4,7 +4,9 @@
 - Waiting for all participants, and inviting everyone to the GitHub project. 
 ### 8:15 PM - 9:00 PM
 - Assigned the tasks
+
  Task Breakdown
+
     Adir Ben-David 40190551 - (beezzyy) 
         - 
     Jonathan Abitbol 40190550 - (yoniabitbol)
