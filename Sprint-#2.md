@@ -18,7 +18,7 @@
     Kassem El-Zoghbi - 40174145 - (NvmKassem)
         - Risk and Feasibility 
     Anis Brachemi - 40177727 - (anisdzdev)
-        - 
+        - Product Features (Core Features, Other Product Requirements)
     Youssef Morcos - 40124441 - (YoussefMorcos)
         - Stakeholder Description (User Environment,Key Stakeholder or User Needs)
     Jonathan Haddad - 40111053 - (jonathan-githubofficial)
