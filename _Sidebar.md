@@ -2,7 +2,7 @@
 **Wiki**
 
 
-* [Home]()
+* [Home](https://github.com/NvmKassem/e-academy/wiki)
 
 * [Sprint 1 Meeting Minutes](https://github.com/NvmKassem/e-academy/wiki/Sprint-%231)
 
