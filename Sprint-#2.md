@@ -6,6 +6,7 @@
 - Read over the outline phase
 - Making sure that each team member understood what is needed to be done by the end of the sprint
 - Assigned the tasks to all team members 
+- Decided to schedule another meeting before the submission to review all tasks together
 
  Task Breakdown:
 
