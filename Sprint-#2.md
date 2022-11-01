@@ -36,4 +36,7 @@
 - Waiting for team members to join 
 ### 9:15 PM - 10:00 PM
 - Review the phase 2 material
+- Making sure all information is correlating throughout the document 
 - Looked at the grading scheme to make sure that everyone finished their tasks appropriately 
+- Left comments for other team members to review some sections of their parts before submission 
+- Discussed what we can add to make our report better 
