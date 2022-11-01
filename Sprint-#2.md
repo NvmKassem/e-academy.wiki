@@ -39,4 +39,4 @@
 - Making sure all information is correlating throughout the document 
 - Looked at the grading scheme to make sure that everyone finished their tasks appropriately 
 - Left comments for other team members to review some sections of their parts before submission 
-- Discussed what we can add to make our report better 
+- Discussed what we can add to make the report better 
