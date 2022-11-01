@@ -3,6 +3,8 @@
 ### 8:00 PM - 8:15 PM
 - Waiting for all participants, and inviting everyone to the GitHub project. 
 ### 8:15 PM - 9:00 PM
+- Read over the outline phase
+- Making sure that each team member understood what is needed to be done by the end of the sprint
 - Assigned the tasks to all team members 
 
  Task Breakdown:
@@ -29,3 +31,9 @@
     Ayman Mansoor - 40108719 - (AymanMansoor)
         - Product overview (Product Perspective)
         - Meeting documentation
+## Meeting Minutes #2 Oct 31th, 2022 9:00 PM
+### 9:00 PM - 9:15 PM
+- Waiting for team members to join 
+### 9:15 PM - 10:00 PM
+- Review the phase 2 material
+- Looked at the grading scheme to make sure that everyone finished their tasks appropriately 
