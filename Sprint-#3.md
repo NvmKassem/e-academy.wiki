@@ -21,7 +21,7 @@
         - 
         - 
     Kassem El-Zoghbi - 40174145 - (NvmKassem)
-        - 
+        - Analysis of Risk/ Risk related to the system
     Anis Brachemi - 40177727 - (anisdzdev)
         - 
     Youssef Morcos - 40124441 - (YoussefMorcos)
