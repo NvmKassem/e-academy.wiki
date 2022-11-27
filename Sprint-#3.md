@@ -12,7 +12,7 @@
  Task Breakdown:
 
     Adir Ben-David 40190551 - (beezzyy) 
-        - 
+        - Purpose of the system
     Jonathan Abitbol 40190550 - (yoniabitbol)
         - Problem Definition
     Reuven Ostrofsky 40188881 - (reuven1203)
