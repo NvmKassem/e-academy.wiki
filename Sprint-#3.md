@@ -16,7 +16,7 @@
     Jonathan Abitbol 40190550 - (yoniabitbol)
         - Problem Definition
     Reuven Ostrofsky 40188881 - (reuven1203)
-        - 
+        - Validation of the Requirements
     Emilie Rosenthal-Bustamante 40134421 - (emrb9)
         - 
         - 
