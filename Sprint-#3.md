@@ -13,10 +13,13 @@
 
     Adir Ben-David 40190551 - (beezzyy) 
         - Purpose of the system
+        - Generate Group Report
     Jonathan Abitbol 40190550 - (yoniabitbol)
         - Problem Definition
+        - Generate Group Report
     Reuven Ostrofsky 40188881 - (reuven1203)
         - Validation of the Requirements
+        - Generate Group Report
     Emilie Rosenthal-Bustamante 40134421 - (emrb9)
         - GUI
         - Presentation Format
