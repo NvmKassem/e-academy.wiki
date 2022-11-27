@@ -29,6 +29,6 @@
     Jonathan Haddad - 40111053 - (jonathan-githubofficial)
         - Change management
     Ayman Mansoor - 40108719 - (AymanMansoor)
-        - Purpose of the system 
+        - System Features 
         - Presentation Format
         - Meeting documentation
