@@ -18,7 +18,7 @@
         - Problem Definition
         - Generate Group Report
     Reuven Ostrofsky 40188881 - (reuven1203)
-        - Validation of the Requirements
+        - Conclusion
         - Generate Group Report
     Emilie Rosenthal-Bustamante 40134421 - (emrb9)
         - GUI
