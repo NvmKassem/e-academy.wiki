@@ -29,5 +29,5 @@
     Jonathan Haddad - 40111053 - (jonathan-githubofficial)
         - 
     Ayman Mansoor - 40108719 - (AymanMansoor)
-        - 
+        - Purpose of the system
         - Meeting documentation
