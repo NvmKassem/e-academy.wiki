@@ -19,7 +19,7 @@
         - Validation of the Requirements
     Emilie Rosenthal-Bustamante 40134421 - (emrb9)
         - GUI
-        - 
+        - Presentation Format
     Kassem El-Zoghbi - 40174145 - (NvmKassem)
         - Analysis of Risk/ Risk related to the system
     Anis Brachemi - 40177727 - (anisdzdev)
@@ -29,5 +29,6 @@
     Jonathan Haddad - 40111053 - (jonathan-githubofficial)
         - Change management
     Ayman Mansoor - 40108719 - (AymanMansoor)
-        - Purpose of the system
+        - Purpose of the system 
+        - Presentation Format
         - Meeting documentation
