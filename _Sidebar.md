@@ -8,4 +8,4 @@
 
 * [Sprint 2 Meeting Minutes](https://github.com/NvmKassem/e-academy/wiki/Sprint-%232)
 
-* [Sprint 3 Meeting Minutes](https://github.com/NvmKassem/e-academy.wiki.git)
+* [Sprint 3 Meeting Minutes](https://github.com/NvmKassem/e-academy/wiki/Sprint-%233)
