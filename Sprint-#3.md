@@ -18,7 +18,7 @@
     Reuven Ostrofsky 40188881 - (reuven1203)
         - Validation of the Requirements
     Emilie Rosenthal-Bustamante 40134421 - (emrb9)
-        - 
+        - GUI
         - 
     Kassem El-Zoghbi - 40174145 - (NvmKassem)
         - Analysis of Risk/ Risk related to the system
