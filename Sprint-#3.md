@@ -25,7 +25,7 @@
     Anis Brachemi - 40177727 - (anisdzdev)
         - Validation of the Requirements
     Youssef Morcos - 40124441 - (YoussefMorcos)
-        - 
+        - Quality Assurance
     Jonathan Haddad - 40111053 - (jonathan-githubofficial)
         - 
     Ayman Mansoor - 40108719 - (AymanMansoor)
